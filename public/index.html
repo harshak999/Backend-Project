@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Your Photo 💫</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Enter Your Details</h1>
+    <form action="/save" method="POST" class="form">
+      <input type="text" name="name" placeholder="Enter Name" required />
+      <input type="text" name="relation" placeholder="Enter Relation" required />
+      <button type="submit" class="photo-btn">Get Your Photo</button>
+    </form>
+
+    <!-- smaller admin-only button -->
+    <a href="view.html" class="admin-link">View All Entries</a>
+  </div>
+</body>
+</html>

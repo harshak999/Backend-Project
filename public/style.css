@@ -1,0 +1,103 @@
+/* General setup */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  background: linear-gradient(145deg, #f6d365, #fda085);
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Card-like container */
+.container {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+h1 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #fda085;
+  box-shadow: 0 0 8px rgba(253,160,133,0.6);
+  outline: none;
+}
+
+/* Main button */
+.photo-btn {
+  width: 100%;
+  background: linear-gradient(90deg, #ff9966, #ff5e62);
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.photo-btn:hover {
+  background: linear-gradient(90deg, #f6d365, #fda085);
+  color: #222;
+}
+
+/* Smaller admin link (bottom) */
+.admin-link {
+  display: inline-block;
+  margin-top: 15px;
+  font-size: 0.85rem;
+  color: #666;
+  text-decoration: none;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+
+.admin-link:hover {
+  opacity: 1;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive tweaks */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.3rem;
+  }
+  .photo-btn {
+    font-size: 1rem;
+    padding: 10px;
+  }
+  input {
+    font-size: 0.95rem;
+  }
+}
